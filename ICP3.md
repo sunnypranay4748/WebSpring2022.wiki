@@ -35,21 +35,30 @@ TASK 2
 RWD 
 1. Added all the imports <br> 
 
-![](C:\Users\sunny\Documents\GitHub\WebSpring2022\WebPart\ICP3\RWD task\wikiscreenshots\img1.png) <br>
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP3/RWD%20task/wikiscreenshots/img1.png) <br>
 
 2. Made the content responsive using the required tags 
 
-![](C:\Users\sunny\Documents\GitHub\WebSpring2022\WebPart\ICP3\RWD task\wikiscreenshots\img2.png) <br>
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP3/RWD%20task/wikiscreenshots/img2.png) <br>
 
-![](C:\Users\sunny\Documents\GitHub\WebSpring2022\WebPart\ICP3\RWD task\wikiscreenshots\img3.png) <br>
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP3/RWD%20task/wikiscreenshots/img3.png) <br>
 
 3. Here is the CSS logic. 
  
 I have added font as per the mock up 
  
-![](C:\Users\sunny\Documents\GitHub\WebSpring2022\WebPart\ICP3\RWD task\wikiscreenshots\img4.png) <br>
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP3/RWD%20task/wikiscreenshots/img4.png) <br>
 
 
 Here are the colors I used as per the mockup
 
-![](C:\Users\sunny\Documents\GitHub\WebSpring2022\WebPart\ICP3\RWD task\wikiscreenshots\img5.png) <br>
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP3/RWD%20task/wikiscreenshots/img5.png) <br>
+
+4. Here is my final output which is responsive. 
+
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP3/RWD%20task/wikiscreenshots/img6.png) <br>
+
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP3/RWD%20task/wikiscreenshots/img7.png) <br>
+
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP3/RWD%20task/wikiscreenshots/img8.png) 
+
