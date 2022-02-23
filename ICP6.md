@@ -20,6 +20,10 @@ Home Page View
 
 ![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP6/img0.png)
 
+The Main logic behind calling the API's
+
+![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP6/img4.png)
+
 Searching with recipe's and the locations
 
 ![](https://github.com/sunnypranay4748/WebSpring2022/blob/main/WebPart/ICP6/img1.png)
